@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atoms for the Future</title>
+<meta name="author" content="Anna Polovkova">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<header class="topbar">
+  <a class="brand" href="#home" title="Home">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="3.2"/><ellipse cx="20" cy="20" rx="17" ry="6.5"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(60 20 20)"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(120 20 20)"/></svg>
+    </span>
+    <span class="brand-text">Atoms <em>for the</em> Future</span>
+  </a>
+  <nav class="mainnav" id="mainnav">
+    <a href="#how">How it works</a>
+    <a href="#inside">Inside a plant</a>
+    <a href="#paks">Paks &amp; Danube</a>
+    <a href="#atoll">Nuclear city</a>
+    <a href="#hackatom">Global HackAtom</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#about">About</a>
+  </nav>
+  <div class="tools">
+    <button class="tool" id="musicBtn" title="Background music on / off" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+      <span>Music</span>
+    </button>
+    <button class="tool" id="sfxBtn" title="Sound effects on / off" aria-pressed="true">
+      <svg viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="wave" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+      <span>Sound</span>
+    </button>
+    <a class="tool exit" href="#exit" title="Exit the application">
+      <svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>
+      <span>Exit</span>
+    </a>
+    <button class="tool burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<main id="app">
+
+<!-- ============ HOME ============ -->
+<section class="page" id="page-home" data-title="Home">
+  <div class="hero">
+    <div class="hero-inner">
+      <p class="kicker">An interactive guide to nuclear energy</p>
+      <h1>Atoms <span>for the</span> Future</h1>
+      <p class="lead">A short guide to how a nuclear power plant works, with photos from our visit to the Beloyarsk NPP and the two projects our student team made for Global HackAtom 2026.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#how">Start with chapter 1</a>
+        <a class="btn ghost" href="#quiz">Take the quiz</a>
+      </div>
+    </div>
+    <p class="hero-caption">Students from many countries in front of the Beloyarsk Nuclear Power Plant, Russia, September 2026</p>
+  </div>
+
+  <div class="wrap">
+    <h2 class="section-title">Chapters</h2>
+    <div class="cards">
+      <a class="card" href="#how"><img src="assets/img/hall-wide.jpg" alt="Reactor hall of the Beloyarsk NPP with the orange reactor cover"><div><h3>1. How it works</h3><p>From splitting atoms to electricity. At the end you can try to keep a reactor stable yourself.</p></div></a>
+      <a class="card" href="#inside"><img src="assets/img/hall-group.jpg" alt="Students in white overalls in the reactor hall"><div><h3>2. Inside a plant</h3><p>A visit to the reactor hall of the Beloyarsk NPP.</p></div></a>
+      <a class="card" href="#paks"><img src="assets/img/paks.jpg" alt="Paks nuclear power plant on the Danube"><div><h3>3. Paks &amp; Danube</h3><p>Hungary's nuclear plant and an idea to turn its heat into fertilizer.</p></div></a>
+      <a class="card" href="#atoll"><img src="assets/img/atoll-card.jpg" alt="Model of the ATOLL-1 city"><div><h3>4. Nuclear city</h3><p>How a city can grow around a nuclear plant, stage by stage.</p></div></a>
+      <a class="card" href="#hackatom"><img src="assets/img/opening-flags.jpg" alt="Teams with national flags at the opening of the Grand Final"><div><h3>5. Global HackAtom</h3><p>The student competition where both projects were made.</p></div></a>
+      <a class="card" href="#quiz"><img src="assets/img/presenting.jpg" alt="Team N-Hack presenting on stage"><div><h3>6. Quiz</h3><p>10 questions about the chapters.</p></div></a>
+    </div>
+    <div class="howto">
+      <h3>How to use this guide</h3>
+      <ul>
+        <li>Use the menu at the top or the chapter cards to move between chapters.</li>
+        <li>Inside a chapter, the small tabs open its sub-pages. The <b>Back</b> button returns you to the previous page.</li>
+        <li>Click on any photo to see it bigger. Turn music and sounds on or off in the top right corner.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 1. HOW IT WORKS ============ -->
+<section class="page" id="page-how" data-title="How it works">
+  <div class="page-head">
+    <a class="back" href="#home">Back</a>
+    <p class="kicker">Chapter 1</p>
+    <h1>How nuclear power works</h1>
+    <p class="lead">A nuclear power plant is a big kettle: it heats water, makes steam, and the steam turns a turbine. The difference is where the heat comes from.</p>
+    <nav class="subnav" data-group="how">
+      <button data-tab="fission" class="active">The atom</button>
+      <button data-tab="chain">From heat to electricity</button>
+      <button data-tab="sim">Run a reactor</button>
+    </nav>
+  </div>
+
+  <div class="wrap">
+    <div class="tab" data-group="how" data-tab="fission">
+      <div class="split">
+        <div class="text">
+          <h2>Splitting the atom</h2>
+          <p>Nuclear fuel is made of <b>uranium</b>. When a uranium-235 atom catches a slow <b>neutron</b>, it becomes unstable and splits into two smaller atoms. This is called <b>fission</b>.</p>
+          <p>Each split releases a lot of heat and two or three new neutrons. These neutrons can split more atoms, which release more neutrons, and so on. This is a <b>chain reaction</b>.</p>
+          <p>In a reactor the chain reaction is kept steady: on average, every fission causes exactly one new fission. Engineers control this with <b>control rods</b>, which absorb extra neutrons.</p>
+          <div class="fact"><span>For scale</span> One uranium fuel pellet, about the size of a fingertip, gives roughly as much energy as one tonne of coal.</div>
+        </div>
+        <figure class="panel fission-box">
+          <canvas id="fissionCanvas" width="560" height="380" aria-label="Animation of a chain reaction"></canvas>
+          <figcaption><button class="btn small primary" id="fissionBtn">Fire a neutron</button><span>Each split atom sends out 2 or 3 new neutrons. Without control rods the number grows very fast.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="tab" data-group="how" data-tab="chain" hidden>
+      <h2>From heat to electricity</h2>
+      <p class="muted">Click on each step of a pressurized water reactor (like the VVER reactors at Paks).</p>
+      <div class="flow" id="plantFlow">
+        <button class="flow-step active" data-step="0"><i>1</i>Fission</button>
+        <button class="flow-step" data-step="1"><i>2</i>Hot water</button>
+        <button class="flow-step" data-step="2"><i>3</i>Steam</button>
+        <button class="flow-step" data-step="3"><i>4</i>Turbine</button>
+        <button class="flow-step" data-step="4"><i>5</i>Grid</button>
+        <button class="flow-step" data-step="5"><i>6</i>Cooling</button>
+      </div>
+      <div class="split">
+        <div class="panel diagram">
+          <svg id="plantSvg" viewBox="0 0 640 330" role="img" aria-label="Diagram of a nuclear power plant">
+            <defs>
+              <linearGradient id="gHot" x1="0" x2="1"><stop offset="0" stop-color="#ff7a3d"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+              <linearGradient id="gCold" x1="0" x2="1"><stop offset="0" stop-color="#3f9aa3"/><stop offset="1" stop-color="#6cc3c9"/></linearGradient>
+            </defs>
+            <g class="part" data-step="0" data-step2="1">
+              <rect x="30" y="80" width="120" height="190" rx="60" class="shell"/>
+              <rect x="62" y="150" width="56" height="90" rx="8" class="core"/>
+              <g class="rods"><rect x="70" y="105" width="6" height="80"/><rect x="87" y="105" width="6" height="80"/><rect x="104" y="105" width="6" height="80"/></g>
+              <text x="90" y="300">Reactor</text>
+            </g>
+            <path class="pipe hot" data-step="1" d="M150 140 H220 V120 H250"/>
+            <path class="pipe cool" data-step="1" d="M250 240 H220 V220 H150"/>
+            <g class="part" data-step="2">
+              <rect x="250" y="90" width="80" height="180" rx="30" class="shell"/>
+              <path d="M268 120 q12 20 0 40 q-12 20 0 40 q12 20 0 40" class="coil"/>
+              <text x="290" y="300">Steam generator</text>
+            </g>
+            <path class="pipe steam" data-step="2" d="M330 110 H400"/>
+            <g class="part" data-step="3">
+              <path d="M400 85 L470 105 L470 155 L400 175 Z" class="shell"/>
+              <circle cx="510" cy="130" r="30" class="shell"/><text x="510" y="135" class="small">G</text>
+              <path d="M470 130 H480" class="axle"/>
+              <text x="450" y="210">Turbine + generator</text>
+            </g>
+            <path class="wire" data-step="4" d="M540 130 H600 V60"/>
+            <g class="part" data-step="4"><path d="M590 60 l10 -30 l10 30 M593 48 h14" class="tower"/><text x="600" y="22" class="small">Grid</text></g>
+            <path class="pipe steam" data-step="5" d="M435 175 V240 H380"/>
+            <g class="part" data-step="5">
+              <rect x="340" y="235" width="60" height="40" rx="8" class="shell"/><text x="370" y="320">Condenser</text>
+              <path class="pipe cool" d="M400 260 H470 Q480 260 490 250"/>
+              <path d="M490 290 Q505 240 495 205 H555 Q545 240 560 290 Z" class="shell"/>
+              <text x="525" y="315">River / cooling tower</text>
+            </g>
+            <path class="pipe cool" data-step="5" d="M340 255 H330"/>
+          </svg>
+        </div>
+        <div class="panel step-text" id="stepText" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="tab" data-group="how" data-tab="sim" hidden>
+      <h2>Run a reactor</h2>
+      <p class="muted">Your city needs power. Move the <b>control rods</b> to keep the reactor between <b>90 % and 105 %</b> power for 10 seconds. Too high, and the safety system will shut it down.</p>
+      <div class="sim">
+        <div class="panel sim-view">
+          <canvas id="reactorCanvas" width="520" height="420" aria-label="Reactor simulation"></canvas>
+        </div>
+        <div class="panel sim-ctrl">
+          <label class="rodlabel" for="rodSlider">Control rods inserted: <b id="rodVal">80 %</b></label>
+          <input type="range" id="rodSlider" min="0" max="100" value="80">
+          <div class="rodhint"><span>Pulled out (more power)</span><span>Pushed in (less power)</span></div>
+          <div class="gauges">
+            <div class="gauge"><span>Power</span><b id="gPower">0 %</b><div class="bar"><i id="gPowerBar"></i><em class="zone"></em></div></div>
+            <div class="gauge"><span>Water temperature</span><b id="gTemp">20 °C</b></div>
+            <div class="gauge"><span>Electricity for the city</span><b id="gMW">0 MW</b></div>
+          </div>
+          <div class="status" id="simStatus">Reactor is cold. Pull the rods out slowly.</div>
+          <div class="goal"><span>Stable time</span><div class="bar"><i id="goalBar"></i></div></div>
+          <div class="sim-buttons">
+            <button class="btn danger" id="scramBtn">SCRAM (emergency stop)</button>
+            <button class="btn ghost small" id="simReset">Reset</button>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. INSIDE A PLANT ============ -->
+<section class="page" id="page-inside" data-title="Inside a plant">
+  <div class="page-head">
+    <a class="back" href="#home">Back</a>
+    <p class="kicker">Chapter 2</p>
+    <h1>Inside a nuclear power plant</h1>
+    <p class="lead">In September 2026 the finalists of Global HackAtom visited the Beloyarsk Nuclear Power Plant near Yekaterinburg, Russia. These photos show what a real plant looks like from inside.</p>
+    <nav class="subnav" data-group="inside">
+      <button data-tab="hall" class="active">Reactor hall</button>
+      <button data-tab="water">Water for cooling</button>
+      <button data-tab="town">The nuclear town</button>
+    </nav>
+  </div>
+  <div class="wrap">
+    <div class="tab" data-group="inside" data-tab="hall">
+      <div class="split">
+        <div class="text">
+          <h2>The reactor hall</h2>
+          <p>The Beloyarsk plant is in the town of Zarechny, about 45 km from Yekaterinburg. It is one of the few places in the world where <b>fast-neutron reactors</b> produce electricity for the grid: the BN-600 unit has worked since 1980, and the BN-800 since 2016.</p>
+          <p>Fast reactors are cooled not by water but by <b>liquid sodium</b>. They can use uranium much more efficiently and even burn some of the long-lived waste from other reactors.</p>
+          <p>Visitors wear white overalls, a helmet and a personal <b>dosimeter</b> (the small black box in the pocket). It measures the radiation dose a person receives. In the hall, the dose is very low and safe.</p>
+        </div>
+        <figure class="photo"><img class="zoom" src="assets/img/hall-anna.jpg" alt="Visitor in white overalls and helmet in the reactor hall" data-caption="In the reactor hall: white overalls, a helmet and a dosimeter in the pocket"><figcaption>Safety clothes and a dosimeter are required in the hall.</figcaption></figure>
+      </div>
+      <div class="gallery g3">
+        <figure><img class="zoom" src="assets/img/hall-wide.jpg" alt="Reactor hall with large silver pipes" data-caption="The reactor hall: thick insulated pipes carry the coolant between the reactor and the heat exchangers"><figcaption>Insulated pipes carry the hot coolant.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/hall-group.jpg" alt="Group of students waving in the reactor hall" data-caption="Finalists of Global HackAtom from many countries in the reactor hall"><figcaption>Finalists from many countries in the hall.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/beloyarsk-flags.jpg" alt="Students with flags in front of the plant" data-caption="In front of the Beloyarsk NPP with the flags of the participating countries"><figcaption>Outside the plant, with the flags of all teams.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="tab" data-group="inside" data-tab="water" hidden>
+      <div class="split">
+        <div class="text">
+          <h2>Why every plant needs water</h2>
+          <p>Only about one third of the heat from a reactor becomes electricity. The rest must be taken away, otherwise the steam cannot turn back into water. This is why nuclear plants are always built next to a river, a lake or the sea, or they use tall <b>cooling towers</b>.</p>
+          <p>The Beloyarsk plant uses the <b>Beloyarsk reservoir</b> on the Pyshma river. The water from the reservoir cools the condensers and then returns, a little warmer, to the reservoir.</p>
+          <p>Fountains like the one in the photo mix the water with air. This helps it cool down and adds oxygen for fish and plants.</p>
+          <div class="fact"><span>See also chapter 3</span> Paks on the Danube has the same problem: warm water goes back into the river. Our Paks-Agro idea deals with it.</div>
+        </div>
+        <div class="gallery g2 tall">
+          <figure><img class="zoom" src="assets/img/reservoir.jpg" alt="Reservoir with a fountain" data-caption="The Beloyarsk reservoir: its water cools the plant, the fountain adds oxygen"><figcaption>The cooling reservoir with a fountain.</figcaption></figure>
+          <figure><img class="zoom" src="assets/img/reservoir-anna.jpg" alt="Author at the reservoir shore" data-caption="On the shore of the Beloyarsk reservoir, Zarechny"><figcaption>On the shore of the reservoir.</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab" data-group="inside" data-tab="town" hidden>
+      <div class="split">
+        <div class="text">
+          <h2>A town built around a plant</h2>
+          <p>Zarechny grew up together with the Beloyarsk plant in the 1960s. Many families work at the station, and the plant also provides heat and jobs for the whole town. Towns like this are called <b>nuclear cities</b>.</p>
+          <p>At the Grand Final the teams drew cards with the names of Russian nuclear towns. Ours said <b>Obninsk</b>, the town where in 1954 the world's first nuclear power plant was connected to the electricity grid.</p>
+          <p>How should such a city grow, and how can it stay safe? This was the topic of our final project, ATOLL-1, in chapter 4.</p>
+          <a class="btn" href="#atoll">Go to the nuclear city</a>
+        </div>
+        <div class="gallery g1">
+          <figure><img class="zoom" src="assets/img/zarechny-group.jpg" alt="Group photo in front of the Rovesnik culture centre" data-caption="The finalists in front of the Rovesnik culture centre in Zarechny"><figcaption>The finalists in Zarechny, in front of the Rovesnik culture centre.</figcaption></figure>
+          <figure><img class="zoom" src="assets/img/draw-obninsk.jpg" alt="Holding a card with the word Obninsk" data-caption="The draw at the Grand Final: our card said Obninsk"><figcaption>The draw at the Grand Final: our card said Obninsk.</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. PAKS ============ -->
+<section class="page" id="page-paks" data-title="Paks &amp; Danube">
+  <div class="page-head">
+    <a class="back" href="#home">Back</a>
+    <p class="kicker">Chapter 3</p>
+    <h1>Paks and the Danube</h1>
+    <p class="lead">Hungary's only nuclear power plant stands on the Danube. What can be done with its heat in a hot summer? This is the idea our team, N-Hack, presented at the Hungarian stage of Global HackAtom.</p>
+    <nav class="subnav" data-group="paks">
+      <button data-tab="plant" class="active">The Paks plant</button>
+      <button data-tab="idea">Our idea: Paks-Agro</button>
+      <button data-tab="video">Video</button>
+    </nav>
+  </div>
+  <div class="wrap">
+    <div class="tab" data-group="paks" data-tab="plant">
+      <div class="split">
+        <div class="text">
+          <h2>Paks Nuclear Power Plant</h2>
+          <ul class="facts">
+            <li><b>Where:</b> on the Danube, about 100 km south of Budapest</li>
+            <li><b>Reactors:</b> 4 VVER-440 pressurized water reactors, started 1982–1987</li>
+            <li><b>Power:</b> about 2,000 MW</li>
+            <li><b>Share:</b> roughly 40–50 % of all electricity made in Hungary</li>
+            <li><b>Future:</b> two new VVER-1200 units are planned (Paks II)</li>
+          </ul>
+          <p>Paks takes its cooling water straight from the Danube. In hot summers the river is already warm, and the water returned to it must not become too hot for fish and plants. On such days the plant sometimes has to <b>reduce its power</b>, exactly when people need electricity for air conditioning.</p>
+        </div>
+        <div class="gallery g1">
+          <figure><img class="zoom" src="assets/img/paks.jpg" alt="Paks nuclear power plant" data-caption="Paks Nuclear Power Plant, Hungary (image from the N-Hack presentation)"><figcaption>Paks NPP, Hungary.</figcaption></figure>
+          <figure><img class="zoom" src="assets/img/paks2.jpg" alt="Visualisation of the planned Paks II units" data-caption="Visualisation of Paks II, the planned new units next to the Danube (image from the N-Hack presentation)"><figcaption>Paks II, the planned new units (visualisation).</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab" data-group="paks" data-tab="idea" hidden>
+      <h2>Paks-Agro: from waste heat to fertilizer</h2>
+      <p class="muted">Hungary imports natural gas to make fertilizer (ammonia) for its farms. Our idea: make it with clean nuclear energy instead, and help the Danube at the same time. Click the steps.</p>
+      <div class="agro" id="agroFlow">
+        <button class="node n-heat active" data-i="0"><b>Paks NPP</b><small>steady power + warm water</small></button>
+        <button class="node n-h2" data-i="1"><b>Electrolysis</b><small>water → H₂ + O₂</small></button>
+        <button class="node n-n2" data-i="2"><b>Air separation</b><small>air → N₂</small></button>
+        <button class="node n-nh3" data-i="3"><b>Ammonia loop</b><small>N₂ + 3H₂ → 2NH₃</small></button>
+        <button class="node n-farm" data-i="4"><b>Fertilizer</b><small>for Hungarian farms</small></button>
+        <button class="node n-o2" data-i="5"><b>Oxygen</b><small>back to the Danube</small></button>
+      </div>
+      <div class="split">
+        <div class="panel agro-text" id="agroText" aria-live="polite"></div>
+        <figure class="photo"><img id="agroImg" class="zoom" src="assets/img/paks-far.jpg" alt="" data-caption=""><figcaption id="agroCap"></figcaption></figure>
+      </div>
+      <div class="numbers">
+        <div><b>1,000 kg</b><span>hydrogen per hour</span></div>
+        <div><b>49,600 t</b><span>fertilizer (ammonia) per year</span></div>
+        <div><b>8,000 kg</b><span>oxygen per hour for the river</span></div>
+        <div><b>~0</b><span>CO₂ from making ammonia</span></div>
+      </div>
+      <p class="tiny">Numbers are concept-level estimates from the N-Hack team presentation (Polovkova Anna, Uwimana Chantal, Oyasola Yussuf, Hebatollah Hassan, Ilyass Jebraoui).</p>
+    </div>
+
+    <div class="tab" data-group="paks" data-tab="video" hidden>
+      <div class="split video-split">
+        <div class="panel video">
+          <video controls preload="metadata" poster="assets/img/poster-paks-agro.jpg"><source src="assets/video/paks-agro-story.webm" type="video/webm"><source src="assets/video/paks-agro-story.mp4" type="video/mp4">Your browser cannot play this video.</video>
+        </div>
+        <div class="text">
+          <h2>The project in 30 seconds</h2>
+          <p>In this short clip I tell how our team prepared the Paks-Agro project for the Hungarian national stage of Global HackAtom: one day of work, a 20-page research proposal and a lot of data.</p>
+          <p>The project was chosen for the international Grand Final in Yekaterinburg, where the task was new: to design a whole nuclear city.</p>
+          <a class="btn" href="#atoll">Next: the nuclear city</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ATOLL-1 ============ -->
+<section class="page" id="page-atoll" data-title="Nuclear city">
+  <div class="page-head">
+    <a class="back" href="#home">Back</a>
+    <p class="kicker">Chapter 4</p>
+    <h1>ATOLL-1: a nuclear city</h1>
+    <p class="lead">The task of the Grand Final was to plan a city that starts with zero people in 2027 and becomes a safe industrial and scientific city by 2050. Our team called its plan ATOLL-1.</p>
+    <nav class="subnav" data-group="atoll">
+      <button data-tab="challenge" class="active">The challenge</button>
+      <button data-tab="viewer">Interactive 4D viewer</button>
+    </nav>
+  </div>
+  <div class="wrap">
+    <div class="tab" data-group="atoll" data-tab="challenge">
+      <h2>A difficult place</h2>
+      <p class="muted">The city stands on a warm coast with natural dangers. Click a card to see how the plan protects people.</p>
+      <div class="hazards" id="hazards">
+        <button class="hz" data-h="0"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 20c3 0 4-2 6.5-2S13 20 16 20s4-2 6.5-2 3.5 2 6.5 2"/><path d="M3 26c3 0 4-2 6.5-2S13 26 16 26s4-2 6.5-2 3.5 2 6.5 2"/><path d="M6 15c0-6 5-10 11-9-3 1-5 4-4 7 1 2 3 2 4 1"/></svg>Tsunami</button>
+        <button class="hz" data-h="1"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="3"/><path d="M16 13c0-5 4-8 10-7M19 16c5 0 8 4 7 10M16 19c0 5-4 8-10 7M13 16c-5 0-8-4-7-10"/></svg>Typhoon</button>
+        <button class="hz" data-h="2"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 17h5l3-8 4 15 4-19 4 15 3-5h5"/></svg>Earthquake</button>
+        <button class="hz" data-h="3"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 5v14.5a5 5 0 1 0 6 0V5a3 3 0 0 0-6 0z"/><path d="M16 12v9"/><path d="M23 8h4M23 13h3"/></svg>Heat</button>
+      </div>
+      <div class="panel hz-text" id="hzText">Choose a danger above.</div>
+      <div class="quote">
+        <p>The 2050 city is not built in 2027. Each stage adds only what people and the economy need at that time.</p>
+        <span>The main rule of ATOLL-1</span>
+      </div>
+    </div>
+
+    <div class="tab" data-group="atoll" data-tab="viewer" hidden>
+      <h2>The interactive 4D viewer</h2>
+      <p class="muted">Our team made this viewer for the ATOLL-1 project: drag the year and watch the city grow on its +15 m safe terrace. Buildings that just appeared have an orange outline. Use the buttons to show or hide the layers.</p>
+      <div class="atoll4d panel">
+        <div id="atollView" class="a-view" aria-label="Isometric model of the ATOLL-1 city"></div>
+        <div class="a-stats">
+          <div><span>Year</span><b id="aYear" class="c-coral"></b></div>
+          <div><span>Population</span><b id="aPop"></b></div>
+          <div><span>Installed power</span><b id="aMW" class="c-amber"></b></div>
+          <div><span>Fresh water, m³/day</span><b id="aWat" class="c-cyan"></b></div>
+          <p class="a-stage"><b id="aStage"></b><br><span id="aStageText"></span></p>
+        </div>
+        <div class="a-ctrl">
+          <div class="a-layers" id="atollLayers">
+            <button data-l="ENERGY" aria-pressed="true">Energy</button><button data-l="WATER" aria-pressed="true">Water</button><button data-l="TRANSPORT" aria-pressed="true">Transport</button><button data-l="ECOLOGY" aria-pressed="true">Ecology</button><button data-l="SAFETY" aria-pressed="true">Safety</button>
+          </div>
+          <input type="range" id="atollYear" min="2027" max="2050" step="1" value="2027" aria-label="Year">
+          <div class="stage-ticks"><span>2027</span><span>2032</span><span>2037</span><span>2042</span><span>2050</span></div>
+        </div>
+      </div>
+      <div class="fact"><span>The city in 2050</span> About 180,000 people, ~1.2 GW of firm electricity, 50,000 m³ of fresh water per day from desalination, a university and a hospital. Mangroves and a reef along the coast protect it from waves.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. HACKATOM ============ -->
+<section class="page" id="page-hackatom" data-title="Global HackAtom">
+  <div class="page-head">
+    <a class="back" href="#home">Back</a>
+    <p class="kicker">Chapter 5</p>
+    <h1>Global HackAtom</h1>
+    <p class="lead">An international competition where student teams solve real problems of the nuclear industry. The Grand Final 2026 took place on 14–15 September in Yekaterinburg, as part of the International Youth Festival.</p>
+    <nav class="subnav" data-group="ha">
+      <button data-tab="story" class="active">The story</button>
+      <button data-tab="photos">Photo gallery</button>
+    </nav>
+  </div>
+  <div class="wrap">
+    <div class="tab" data-group="ha" data-tab="story">
+      <ol class="timeline">
+        <li><time>May 2026</time><h3>National stage, Hungary</h3><p>Students of the University of Dunaújváros formed the team N-Hack and prepared the Paks-Agro project in one day. The team won the Hungarian stage.</p></li>
+        <li><time>14 September 2026</time><h3>Opening of the Grand Final</h3><p>The teams came on stage with their national flags: Brazil, Vietnam, Hungary and many others. The task of the final: plan a new nuclear city, from zero people to 2050.</p><img class="zoom" src="assets/img/opening-flags.jpg" alt="Opening ceremony with flags" data-caption="Opening of the Global HackAtom Grand Final, Yekaterinburg"></li>
+        <li><time>15 September 2026</time><h3>Presentation</h3><p>We presented ATOLL-1, a nuclear city that grows in four stages, to the jury.</p><img class="zoom" src="assets/img/presenting.jpg" alt="Team presenting on stage" data-caption="Team N-Hack presents ATOLL-1: Stage IV, the mature nuclear city"></li>
+        <li><time>Results</time><h3>A special nomination</h3><p>Our team received a special nomination from Rosmolodezh, the Russian Federal Agency for Youth Affairs.</p><img class="zoom" src="assets/img/award.jpg" alt="Team receiving the nomination" data-caption="Receiving the Rosmolodezh nomination"></li>
+        <li><time>After the final</time><h3>Visit to a real plant</h3><p>The finalists visited the Beloyarsk NPP and the town of Zarechny. See chapter 02.</p></li>
+      </ol>
+    </div>
+    <div class="tab" data-group="ha" data-tab="photos" hidden>
+      <div class="gallery masonry">
+        <figure><img class="zoom" src="assets/img/team-flag.jpg" alt="Team with the Hungarian flag" data-caption="Team Hungary in front of the Grand Final screen"><figcaption>Team Hungary at the Grand Final.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/opening-flags.jpg" alt="Flags on stage" data-caption="The opening ceremony: every team with its national flag"><figcaption>The opening ceremony.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/flag-stage.jpg" alt="Carrying the Hungarian flag on stage" data-caption="Carrying the Hungarian flag at the opening"><figcaption>Carrying the Hungarian flag.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/presenting-close.jpg" alt="Speaking with a microphone" data-caption="Presenting ATOLL-1 to the jury"><figcaption>Presenting ATOLL-1.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/final-group.jpg" alt="All finalists on stage" data-caption="All finalists of Global HackAtom 2026 together"><figcaption>All finalists together.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/award.jpg" alt="Award ceremony" data-caption="The Rosmolodezh nomination"><figcaption>The Rosmolodezh nomination.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/presenting.jpg" alt="Team on stage" data-caption="On stage with the slide “Mature Nuclear City”"><figcaption>“Mature Nuclear City”, stage IV.</figcaption></figure>
+        <figure><img class="zoom" src="assets/img/draw-obninsk.jpg" alt="Obninsk card" data-caption="The draw: Obninsk"><figcaption>The draw: Obninsk.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. QUIZ ============ -->
+<section class="page" id="page-quiz" data-title="Quiz">
+  <div class="page-head">
+    <a class="back" href="#home">Back</a>
+    <p class="kicker">Chapter 6</p>
+    <h1>Test yourself</h1>
+    <p class="lead">10 questions about everything in this guide. Different question types: choose, true or false, and drag and drop.</p>
+  </div>
+  <div class="wrap">
+    <div class="panel quiz" id="quiz">
+      <div class="quiz-top"><span id="qNum"></span><span id="qScore"></span></div>
+      <div class="progress"><i id="qProgress"></i></div>
+      <div id="qBody"></div>
+      <div class="quiz-foot">
+        <p id="qFeedback" class="feedback" aria-live="polite"></p>
+        <button class="btn primary" id="qNext" hidden>Next</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" id="page-about" data-title="About">
+  <div class="page-head">
+    <a class="back" href="#home">Back</a>
+    <h1>About this project</h1>
+  </div>
+  <div class="wrap about">
+    <div class="split">
+      <div class="text">
+        <h2>Concept</h2>
+        <p><b>Atoms for the Future</b> is an offline multimedia guide for students who want to understand nuclear energy. It starts with the atom, shows a real power plant, and ends with real student projects about how nuclear energy can help cities and farms.</p>
+        <p>The simulator and the animations explain the physics. The photos show the places we actually visited. The video tells how the Paks-Agro project was made, and the quiz at the end checks what the reader remembers.</p>
+        <h2>Author</h2>
+        <p>Anna Polovkova<br>Computer Science Engineering, University of Dunaújváros<br>Multimedia course, final work, 2026</p>
+      </div>
+      <div class="text">
+        <h2>Media</h2>
+        <ul class="facts">
+          <li>Photos: personal archive and the photographers of the International Youth Festival 2026.</li>
+          <li>Paks, Danube and city model images: N-Hack team presentations.</li>
+          <li>Video: own video for the International Youth Festival.</li><li>Interactive 4D viewer: made by team N-Hack for the ATOLL-1 project.</li>
+          <li>Background music and sound effects: made by the author.</li>
+          <li>Simulator and diagrams: HTML5 canvas and SVG.</li>
+        </ul>
+        <h2>Sources</h2>
+        <ul class="facts">
+          <li>IAEA, <a href="https://pris.iaea.org/PRIS/home.aspx">Power Reactor Information System (PRIS)</a>; <a href="https://www.iaea.org/topics/infrastructure-development/milestones-approach">Milestones Approach</a></li>
+          <li>World Nuclear Association, <a href="https://world-nuclear.org/information-library/country-profiles/countries-g-n/hungary">Nuclear Power in Hungary</a>; <a href="https://world-nuclear.org/information-library/country-profiles/countries-o-s/russia-nuclear-power">Nuclear Power in Russia</a></li>
+          <li>Rosenergoatom, <a href="https://www.rosenergoatom.ru/stations_projects/sayt-beloyarskoy-aes/">Beloyarsk NPP</a></li>
+          <li>Team N-Hack: Paks-Agro (2026), ATOLL-1 (2026), team presentations</li>
+          <li class="tiny">Links checked in December 2026.</li>
+        </ul>
+        <h2>Technology</h2>
+        <p>HTML5, CSS3 and JavaScript. Works without internet: open <code>index.html</code> in any modern browser.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXIT ============ -->
+<section class="page" id="page-exit" data-title="Exit">
+  <div class="exit-screen">
+    <span class="brand-mark big" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="3.2"/><ellipse cx="20" cy="20" rx="17" ry="6.5"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(60 20 20)"/><ellipse cx="20" cy="20" rx="17" ry="6.5" transform="rotate(120 20 20)"/></svg></span>
+    <h1>Close the guide?</h1>
+    <p>The page will try to close this tab.</p>
+    <div class="hero-actions center">
+      <button class="btn primary" id="closeApp">Yes, close</button>
+      <a class="btn ghost" href="#home">No, back to home</a>
+    </div>
+    <p class="tiny" id="closeHint" hidden>Your browser does not allow pages to close themselves. You can now close this tab or window.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-prev" aria-label="Previous">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-next" aria-label="Next">›</button>
+</div>
+
+<footer class="foot">Atoms for the Future · Anna Polovkova · 2026</footer>
+
+<audio id="music" src="assets/audio/ambient-loop.mp3" loop preload="none"></audio>
+<audio id="sndGood" src="assets/audio/good.mp3" preload="auto"></audio>
+<audio id="sndBad" src="assets/audio/bad.mp3" preload="auto"></audio>
+
+<script src="js/app.js"></script>
+<script src="js/atoll4d.js"></script>
+<script src="js/fission.js"></script>
+<script src="js/reactor.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>
