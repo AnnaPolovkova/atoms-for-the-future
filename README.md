@@ -6,6 +6,8 @@ It explains how a nuclear power plant works, then shows a real one: the Beloyars
 
 The site is plain HTML, CSS and JavaScript. It runs offline and needs no build step or libraries.
 
+Live here [Click](https://annapolovkova.github.io/atoms-for-the-future/)
+
 ![Home page](docs/screen-home.png)
 
 ## What's inside
